@@ -64,7 +64,7 @@ function render(){
   let h='', kind='';
   if(step===0){
     kind='home';
-    h=`<div class="small">✧ A LITTLE CHRISTMAS STORY ✧</div>${art('town')}<h1>圣诞小镇的秘密</h1><div class="story">在一个遥远的小镇里，\n藏着一个秘密，\n等待着一位18岁的少女前来寻找。<button class="primary" data-act="next">开启冒险 ✧</button><div class="small">A little Christmas magic awaits.</div>`;
+    h=`<div class="small">✧ A LITTLE CHRISTMAS STORY ✧</div>${art('town')}<h1>圣诞小镇的秘密</h1><div class="story">在一个遥远的小镇里，\n藏着一个秘密，\n等待着一位18岁的少女前来寻找。<button class="primary" data-act="next">开启冒险 ✧</button>`;
   }else if(step<=6){
     kind='chapter';
     const q=Q[step-1];
