@@ -152,7 +152,7 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outl
 button:active { transform: scale(.98); }
 .primary, .yes { background: var(--red); color: var(--cream); border-color: #e4d2aab0; }
 @media (hover: hover) { .primary:hover, .yes:hover { background: #a2534b; } }
-.home .primary, .result .primary { width: 100%; max-width: 320px; }
+.home .primary, .result .primary {  width: 100%; max-width: 320px; margin-top: 28px; margin-bottom: 16px; }
 .home .small:last-child { margin: 14px 0 0; font-size: 21px; letter-spacing: 0; }
 .answer { display: flex; width: 100%; align-items: center; text-align: left; gap: 11px; padding: 10px 15px; margin: 9px 0; border-radius: 19px; }
 .answer b { font: 24px/1 var(--script); color: #92514a; flex: 0 0 20px; text-align: center; }
