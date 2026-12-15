@@ -39,7 +39,7 @@ const artDescriptions={
 function result(){
   let a=(answers[0]===0?2:0)+(answers[1]===0?2:0)+(answers[3]===0?1:0),
       d=(answers[0]===1?2:0)+(answers[1]===1?2:0)+(answers[2]===0?1:0)+(answers[3]===1?1:0),
-      c=(answers[2]===1?4:0)+(answers[3]===0?1:0);
+      c=(answers[2]===1?3:0)+(answers[3]===0?1:0);
   return c>=a&&c>=d?2:a>=d?0:1;
 }
 function art(name){
