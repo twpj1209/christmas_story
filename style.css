@@ -240,3 +240,11 @@ button:active { transform: scale(.98); }
   padding: 14px 18px;
   margin: 12px 0;
 }
+.screen {
+  padding-bottom: 36px;
+}
+@media (max-width: 420px) {
+  .screen {
+    padding-bottom: 32px;
+  }
+}
